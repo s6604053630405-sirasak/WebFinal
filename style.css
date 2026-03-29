@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    font-family: 'Sarabun', sans-serif;
+}
+
+body {
+    background-color: #fff5f0; /* พื้นหลังสีส้มอ่อนๆ เกือบขาว */
+    margin: 0;
+    padding: 0;
+    color: #444;
+}
+
+.nav {
+    background: linear-gradient(135deg, #ff7800 0%, #ff5400 100%);
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(255, 84, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.user-info strong {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.btn-logout {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    transition: 0.3s;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.btn-logout:hover {
+    background-color: #ffffff;
+    color: #ff5400;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #e65c00;
+    border-left: 6px solid #ff7800;
+    padding-left: 15px;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead th {
+    background-color: #fff9f5;
+    color: #888;
+    padding: 18px;
+    text-align: left;
+    border-bottom: 3px solid #ff7800;
+}
+
+tbody td {
+    padding: 18px;
+    border-bottom: 1px solid #eee;
+}
+
+tbody tr:hover {
+    background-color: #fffdfb;
+}
+
+.btn-reg {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    width: 100%;
+    box-shadow: 0 4px 0 #27ae60;
+}
+
+.btn-reg:hover {
+    background-color: #27ae60;
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #219150;
+}
+
+.btn-reg:active {
+    transform: translateY(4px);
+    box-shadow: none;
+}
+
+.btn-reg:disabled {
+    background-color: #bdc3c7;
+    box-shadow: none;
+    cursor: not-allowed;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #ff7800;
+}
+
+.login-card {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    width: 380px;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 14px;
+    background-color: #ff7800;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background-color: #e65c00;
+}
+
+.login-container {
+    display: flex;       
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;         
+    background: linear-gradient(135deg, #ff7800 0%, #ffc107 100%); 
+    margin: 0;
+}
+
+/* ตัวกล่อง Login */
+.login-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px; 
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #fdfdfd;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.login-card input:focus {
+    border-color: #ff7800;
+    outline: none;
+    box-shadow: 0 0 5px rgba(255, 120, 0, 0.3);
+}
+
+.btn-drop {
+    background-color: #ff4757; /* สีแดงสด */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 3px 0 #cf3544;
+}
+
+.btn-drop:hover {
+    background-color: #ff6b81;
+    transform: translateY(1px);
+    box-shadow: 0 1px 0 #cf3544;
+}
+
+.btn-drop:active {
+    transform: translateY(3px);
+    box-shadow: none;
+}
